@@ -2,6 +2,13 @@
 ## Docker Getting Started Guide
 https://docs.docker.com/get-started/
 
+### Get Docker
+https://docs.docker.com/get-started/get-docker/
+
+### What is Docker:
+https://docs.docker.com/get-started/docker-overview/
+
+
 
 Docker is a way to package applications into "containers."  
 - Oranges
